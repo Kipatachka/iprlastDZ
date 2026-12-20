@@ -136,7 +136,7 @@ HTTP/1.1 200 OK
 {"jsonrpc":"2.0","id":6,"result":{"content":[{"text":"Клуб не найден","type":"text"}],"isError":false,"structuredContent":{"result":"Клуб не найден"}}}
 
 ## 8. Контейнер на ВМ
-Вместо вм делал всё на локально на ноутбуке
+Вместо вм делал всё локально на ноутбуке
 - Мои команды сборки и запуска:
 sudo docker build -t club-mcp .
 sudo docker run -d --name club-mcp -p 127.0.0.1:8000:8000 club-mcp
